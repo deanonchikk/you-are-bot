@@ -7,3 +7,6 @@ __pycache__/
 submissions/
 
 catboost_info/
+
+notebooks/similarity_stacking_seed2024.ipynb
+features/all_features_cv_progress.csv
